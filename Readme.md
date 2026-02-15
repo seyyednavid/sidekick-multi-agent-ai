@@ -237,10 +237,17 @@ pip install -r requirements.txt
 
 Set environment variables:
 
+### OpenAI
 OPENAI_API_KEY=your_openai_key_here
+
+### Web Search (Google Serper)
 SERPER_API_KEY=your_serper_key_here
+
+### Push Notifications (Pushover)
 PUSHOVER_TOKEN=your_pushover_token
 PUSHOVER_USER=your_pushover_user
+
+### Optional: LangSmith Tracing
 LANGSMITH_API_KEY=your_langsmith_key
 LANGSMITH_PROJECT=LangGraph
 LANGSMITH_ENDPOINT=https://api.smith.langchain.com
